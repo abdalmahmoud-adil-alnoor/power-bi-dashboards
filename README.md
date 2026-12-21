@@ -2,9 +2,14 @@
 
 A collection of Power BI dashboards for executive reporting and business-intelligence analysis, designed to turn raw data into clear, interactive views for decision-making.
 
+## Results image
+
+![Power BI executive overview](executive-overview.png)
+
 ## Contents
 
 - `power-bi-dashboards.zip` — the complete project archive. Download and extract it to access the Power BI files and supporting assets.
+- `executive-overview.png` — results image shown above.
 - `README.md` — this documentation.
 
 ## Highlights
