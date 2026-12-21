@@ -1,2 +1,20 @@
-# power-bi-dashboards
-Power BI dashboards and executive reporting — project archive and documentation.
+# Power BI Dashboards
+
+A collection of Power BI dashboards for executive reporting and business-intelligence analysis, designed to turn raw data into clear, interactive views for decision-making.
+
+## Contents
+
+- `power-bi-dashboards.zip` — the complete project archive. Download and extract it to access the Power BI files and supporting assets.
+- `README.md` — this documentation.
+
+## Highlights
+
+- Executive overview reporting.
+- Interactive visuals, filters, and drill-down exploration.
+- KPI-focused dashboard design for business users.
+
+## How to use
+
+1. Download `power-bi-dashboards.zip` from this repository.
+2. Extract the archive.
+3. Open the Power BI file(s) in Power BI Desktop and explore the report pages.
