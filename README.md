@@ -23,3 +23,7 @@ A collection of Power BI dashboards for executive reporting and business-intelli
 1. Download `power-bi-dashboards.zip` from this repository.
 2. Extract the archive.
 3. Open the Power BI file(s) in Power BI Desktop and explore the report pages.
+
+## Portfolio
+
+Project page: [Power BI Dashboards by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/power-bi-dashboards/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/power-bi-dashboards/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
