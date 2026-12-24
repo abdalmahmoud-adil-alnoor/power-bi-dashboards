@@ -1,0 +1,26 @@
+{
+  "synthetic_data": true,
+  "period_start": "2024-01-01",
+  "period_end": "2025-12-31",
+  "sales_lines": 32522,
+  "orders": 19000,
+  "active_customers": 2997,
+  "units_sold_net": 50840,
+  "net_revenue_sar": 10377327.3,
+  "gross_profit_sar": 3613777.26,
+  "gross_margin_pct": 34.82,
+  "average_order_value_sar": 546.18,
+  "revenue_per_active_customer_sar": 3462.57,
+  "discount_rate_pct": 5.94,
+  "return_lines": 802,
+  "return_rate_pct": 2.47,
+  "revenue_by_year_sar": {
+    "2024": 4885002.62,
+    "2025": 5492324.68
+  },
+  "latest_year_revenue_growth_pct": 12.43,
+  "best_category": "Electronics",
+  "best_region": "Central",
+  "best_store": "Riyadh Central",
+  "best_month": "2025-12"
+}

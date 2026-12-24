@@ -1,0 +1,13 @@
+store_key,store_name,city,region,store_type,size_sqm
+1,Riyadh Central,Riyadh,Central,Flagship,4200
+2,Riyadh North,Riyadh,Central,Standard,2600
+3,Riyadh East,Riyadh,Central,Standard,2300
+4,Jeddah Corniche,Jeddah,Western,Flagship,3900
+5,Jeddah South,Jeddah,Western,Standard,2100
+6,Makkah Central,Makkah,Western,Standard,2400
+7,Madinah Central,Madinah,Western,Standard,2000
+8,Dammam Central,Dammam,Eastern,Flagship,3400
+9,Khobar Seafront,Khobar,Eastern,Standard,2200
+10,Abha Central,Abha,Southern,Standard,1700
+11,Tabuk Central,Tabuk,Northern,Standard,1600
+12,Online Store,Online,Online,Online,0

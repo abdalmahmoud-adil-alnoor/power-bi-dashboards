@@ -1,0 +1,2 @@
+synthetic_data,period_start,period_end,sales_lines,orders,active_customers,units_sold_net,net_revenue_sar,gross_profit_sar,gross_margin_pct,average_order_value_sar,revenue_per_active_customer_sar,discount_rate_pct,return_lines,return_rate_pct,latest_year_revenue_growth_pct,best_category,best_region,best_store,best_month
+True,2024-01-01,2025-12-31,32522,19000,2997,50840,10377327.3,3613777.26,34.82,546.18,3462.57,5.94,802,2.47,12.43,Electronics,Central,Riyadh Central,2025-12

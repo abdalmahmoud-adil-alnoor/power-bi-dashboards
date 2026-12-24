@@ -1,0 +1,155 @@
+/*
+    Retail Sales DAX measures
+    =========================
+    Data note: every table in this project is synthetic and generated from
+    a fixed seed. These measures demonstrate dashboard logic and do not
+    describe a real retailer.
+
+    Setup before pasting measures into Power BI:
+    1. Import the five CSV files from the data folder.
+    2. Rename the tables to DimDate, DimProduct, DimStore, DimCustomer,
+       and FactSales.
+    3. Create single direction relationships from each dimension key to
+       the matching FactSales key.
+    4. Mark DimDate as the date table using its date column.
+    5. Create a measures table, then paste one measure at a time.
+
+    Column names below use the CSV column names. If you rename columns in
+    Power Query to friendly names, update the references to match.
+*/
+
+// ---------------------------------------------------------------------
+// Core sales measures
+// ---------------------------------------------------------------------
+
+Total Revenue =
+SUM ( FactSales[net_revenue_sar] )
+
+Total Gross Sales =
+SUM ( FactSales[gross_amount_sar] )
+
+Total Discount =
+SUM ( FactSales[discount_amount_sar] )
+
+Total Cost =
+SUM ( FactSales[cost_amount_sar] )
+
+Gross Profit =
+SUM ( FactSales[gross_profit_sar] )
+
+Gross Margin % =
+DIVIDE ( [Gross Profit], [Total Revenue] )
+
+Discount Rate % =
+DIVIDE ( [Total Discount], [Total Gross Sales] )
+
+Units Sold =
+SUM ( FactSales[quantity] )
+
+Total Orders =
+DISTINCTCOUNT ( FactSales[order_id] )
+
+Sales Lines =
+COUNTROWS ( FactSales )
+
+Active Customers =
+DISTINCTCOUNT ( FactSales[customer_key] )
+
+Average Order Value =
+DIVIDE ( [Total Revenue], [Total Orders] )
+
+Revenue per Customer =
+DIVIDE ( [Total Revenue], [Active Customers] )
+
+Revenue per Unit =
+DIVIDE ( [Total Revenue], [Units Sold] )
+
+Profit per Order =
+DIVIDE ( [Gross Profit], [Total Orders] )
+
+// ---------------------------------------------------------------------
+// Returns and quality
+// ---------------------------------------------------------------------
+
+Return Lines =
+CALCULATE ( COUNTROWS ( FactSales ), FactSales[is_return] = TRUE () )
+
+Return Rate % =
+DIVIDE ( [Return Lines], [Sales Lines] )
+
+Returned Revenue =
+ABS (
+    CALCULATE ( [Total Revenue], FactSales[is_return] = TRUE () )
+)
+
+// ---------------------------------------------------------------------
+// Time intelligence. DimDate must be marked as the date table.
+// ---------------------------------------------------------------------
+
+Revenue MTD =
+TOTALMTD ( [Total Revenue], DimDate[date] )
+
+Revenue QTD =
+TOTALQTD ( [Total Revenue], DimDate[date] )
+
+Revenue YTD =
+TOTALYTD ( [Total Revenue], DimDate[date] )
+
+Revenue Previous Year =
+CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( DimDate[date] ) )
+
+Revenue YoY =
+[Total Revenue] - [Revenue Previous Year]
+
+Revenue YoY % =
+DIVIDE ( [Revenue YoY], [Revenue Previous Year] )
+
+Revenue Rolling 3M =
+CALCULATE (
+    [Total Revenue],
+    DATESINPERIOD ( DimDate[date], MAX ( DimDate[date] ), -3, MONTH )
+) / 3
+
+Revenue Rolling 12M =
+CALCULATE (
+    [Total Revenue],
+    DATESINPERIOD ( DimDate[date], MAX ( DimDate[date] ), -12, MONTH )
+)
+
+// ---------------------------------------------------------------------
+// Share and ranking helpers for bar charts and tables
+// ---------------------------------------------------------------------
+
+Category Revenue Share % =
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALL ( DimProduct[category] ) )
+)
+
+Region Revenue Share % =
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALL ( DimStore[region] ) )
+)
+
+Store Rank =
+RANKX ( ALL ( DimStore[store_name] ), [Total Revenue], , DESC, Dense )
+
+Product Rank =
+RANKX ( ALL ( DimProduct[product_name] ), [Total Revenue], , DESC, Dense )
+
+Top Product Revenue =
+MAXX ( VALUES ( DimProduct[product_name] ), [Total Revenue] )
+
+// ---------------------------------------------------------------------
+// Channel mix
+// ---------------------------------------------------------------------
+
+Online Revenue =
+CALCULATE (
+    [Total Revenue],
+    FactSales[channel] IN { "Online", "Mobile App" }
+)
+
+Online Revenue Share % =
+DIVIDE ( [Online Revenue], [Total Revenue] )

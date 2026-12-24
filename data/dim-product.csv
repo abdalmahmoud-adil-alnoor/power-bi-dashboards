@@ -1,0 +1,61 @@
+product_key,sku,product_name,category,subcategory,brand,list_price_sar,unit_cost_sar
+1,SKU-0001,Wireless Earbuds,Electronics,Electronics,Sahara Living,458.58,287.99
+2,SKU-0002,Smart Watch,Electronics,Electronics,Lumina,1157.6,841.61
+3,SKU-0003,Bluetooth Speaker,Electronics,Electronics,Palm and Pine,173.26,106.54
+4,SKU-0004,Laptop,Electronics,Electronics,Meridian,3877.96,2575.69
+5,SKU-0005,Tablet,Electronics,Electronics,Solace,978.36,623.56
+6,SKU-0006,Mechanical Keyboard,Electronics,Electronics,Sahara Living,365.86,263.01
+7,SKU-0007,Wireless Mouse,Electronics,Electronics,Lumina,252.84,186.18
+8,SKU-0008,Monitor,Electronics,Electronics,Palm and Pine,1014.58,646.32
+9,SKU-0009,Power Bank,Electronics,Electronics,Meridian,168.83,106.71
+10,SKU-0010,Noise Cancelling Headphones,Electronics,Electronics,Solace,1061.1,718.9
+11,SKU-0011,Air Fryer,Home and Kitchen,Home and Kitchen,Sahara Living,590.14,322.19
+12,SKU-0012,Coffee Maker,Home and Kitchen,Home and Kitchen,Lumina,878.49,502.74
+13,SKU-0013,Knife Set,Home and Kitchen,Home and Kitchen,Palm and Pine,332.52,187.01
+14,SKU-0014,Storage Box Set,Home and Kitchen,Home and Kitchen,Meridian,109.67,65.61
+15,SKU-0015,Desk Lamp,Home and Kitchen,Home and Kitchen,Solace,96.77,58.21
+16,SKU-0016,Bedding Set,Home and Kitchen,Home and Kitchen,Sahara Living,446.9,250.12
+17,SKU-0017,Vacuum Flask,Home and Kitchen,Home and Kitchen,Lumina,68.32,36.85
+18,SKU-0018,Dinner Set,Home and Kitchen,Home and Kitchen,Palm and Pine,279.26,177.73
+19,SKU-0019,Humidifier,Home and Kitchen,Home and Kitchen,Meridian,131.48,70.74
+20,SKU-0020,Curtain Pair,Home and Kitchen,Home and Kitchen,Solace,143.46,87.87
+21,SKU-0021,Hair Dryer,Beauty and Care,Beauty and Care,Sahara Living,230.15,125.93
+22,SKU-0022,Electric Toothbrush,Beauty and Care,Beauty and Care,Lumina,436.94,232.28
+23,SKU-0023,Skin Care Set,Beauty and Care,Beauty and Care,Palm and Pine,189.74,100.74
+24,SKU-0024,Perfume 50ml,Beauty and Care,Beauty and Care,Meridian,422.0,224.16
+25,SKU-0025,Beard Trimmer,Beauty and Care,Beauty and Care,Solace,122.98,64.37
+26,SKU-0026,Makeup Brush Set,Beauty and Care,Beauty and Care,Sahara Living,167.04,92.13
+27,SKU-0027,Sunscreen,Beauty and Care,Beauty and Care,Lumina,94.23,47.49
+28,SKU-0028,Hair Straightener,Beauty and Care,Beauty and Care,Palm and Pine,270.44,131.99
+29,SKU-0029,Body Lotion,Beauty and Care,Beauty and Care,Meridian,38.79,23.07
+30,SKU-0030,Nail Care Kit,Beauty and Care,Beauty and Care,Solace,112.52,63.96
+31,SKU-0031,Running Shoes,Fashion,Fashion,Sahara Living,453.36,241.76
+32,SKU-0032,Cotton Hoodie,Fashion,Fashion,Lumina,225.94,130.89
+33,SKU-0033,Denim Jacket,Fashion,Fashion,Palm and Pine,288.8,170.3
+34,SKU-0034,Sports Leggings,Fashion,Fashion,Meridian,83.62,44.06
+35,SKU-0035,Leather Wallet,Fashion,Fashion,Solace,134.06,72.45
+36,SKU-0036,Sunglasses,Fashion,Fashion,Sahara Living,397.69,196.19
+37,SKU-0037,Backpack,Fashion,Fashion,Lumina,135.32,77.79
+38,SKU-0038,Formal Shirt,Fashion,Fashion,Palm and Pine,157.72,92.19
+39,SKU-0039,Summer Dress,Fashion,Fashion,Meridian,279.4,155.88
+40,SKU-0040,Cap,Fashion,Fashion,Solace,98.79,52.81
+41,SKU-0041,Yoga Mat,Sports and Fitness,Sports and Fitness,Sahara Living,172.96,98.05
+42,SKU-0042,Dumbbell Pair,Sports and Fitness,Sports and Fitness,Lumina,105.81,61.47
+43,SKU-0043,Resistance Bands,Sports and Fitness,Sports and Fitness,Palm and Pine,104.01,64.94
+44,SKU-0044,Water Bottle,Sports and Fitness,Sports and Fitness,Meridian,40.29,24.2
+45,SKU-0045,Fitness Tracker Band,Sports and Fitness,Sports and Fitness,Solace,129.46,80.57
+46,SKU-0046,Cycling Gloves,Sports and Fitness,Sports and Fitness,Sahara Living,93.62,55.71
+47,SKU-0047,Tennis Racket,Sports and Fitness,Sports and Fitness,Lumina,349.76,208.46
+48,SKU-0048,Foam Roller,Sports and Fitness,Sports and Fitness,Palm and Pine,85.18,44.94
+49,SKU-0049,Gym Bag,Sports and Fitness,Sports and Fitness,Meridian,111.42,61.3
+50,SKU-0050,Jump Rope,Sports and Fitness,Sports and Fitness,Solace,83.15,46.13
+51,SKU-0051,Coffee Beans 500g,Grocery and Pantry,Grocery and Pantry,Sahara Living,64.94,50.98
+52,SKU-0052,Olive Oil 1L,Grocery and Pantry,Grocery and Pantry,Lumina,81.73,61.86
+53,SKU-0053,Honey Jar,Grocery and Pantry,Grocery and Pantry,Palm and Pine,84.94,60.28
+54,SKU-0054,Mixed Nuts 400g,Grocery and Pantry,Grocery and Pantry,Meridian,42.23,29.69
+55,SKU-0055,Dates Box,Grocery and Pantry,Grocery and Pantry,Solace,71.02,45.0
+56,SKU-0056,Tea Selection,Grocery and Pantry,Grocery and Pantry,Sahara Living,43.36,31.73
+57,SKU-0057,Protein Bars Pack,Grocery and Pantry,Grocery and Pantry,Lumina,77.68,50.31
+58,SKU-0058,Pasta Pack,Grocery and Pantry,Grocery and Pantry,Palm and Pine,37.03,25.68
+59,SKU-0059,Spice Set,Grocery and Pantry,Grocery and Pantry,Meridian,67.41,48.61
+60,SKU-0060,Chocolate Box,Grocery and Pantry,Grocery and Pantry,Solace,104.25,73.81
